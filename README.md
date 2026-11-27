@@ -28,7 +28,7 @@ statuses, backup round trip on a fresh install, digest/widgets/lock on a physica
 ```bash
 make image      # build the dev image (once, and after Dockerfile changes)
 make check      # unit tests and lint
-make debug      # debug APK
+make dev        # debug APK in dist/<app>-<version>-<yyyymmddhhmm>.apk (versionName `<version>-YYYYMMDDHHmm`, versionCode `yyMMddHH`)
 make install    # install on a device/emulator
 make release    # signed APK and AAB (needs signing, see below)
 make help       # every target
@@ -50,7 +50,7 @@ tracked `app.properties`, then the default in `app/build.gradle.kts`.
 | `APP_VERSION_NAME` / `APP_VERSION_CODE` | not set (the release workflow sets them; defaults `0.1.0` / `1`) |
 
 ```bash
-APP_NAME="My App" APP_ID=com.example.myapp make debug
+APP_NAME="My App" APP_ID=com.example.myapp make dev
 ```
 
 ## Release signing

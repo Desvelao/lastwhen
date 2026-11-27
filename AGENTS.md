@@ -26,7 +26,7 @@ A native Android app (Kotlin, Jetpack Compose, Material 3). Offline tracker that
 ```bash
 make image      # once, and after Dockerfile changes
 make check      # the standard check: unit tests and lint
-make debug      # debug APK
+make dev        # debug APK in dist/<app>-<version>-<yyyymmddhhmm>.apk (versionName `<version>-YYYYMMDDHHmm`, versionCode `yyMMddHH`)
 make install    # needs a device/emulator
 make release    # needs signing (README)
 ```

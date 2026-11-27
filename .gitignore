@@ -29,3 +29,6 @@ Thumbs.db
 # Added by git-repo-prep (local task tooling)
 tack.yaml
 tasks.csv
+
+# Dev APKs (make dev)
+dist/
