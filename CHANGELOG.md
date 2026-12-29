@@ -7,6 +7,9 @@ workflow publishes the matching section as the GitHub Release notes.
 
 ## [Unreleased]
 
+### Changed
+- New launcher and notification icon: a check mark that loops back into a history arrow.
+
 ## [0.1.0] - 2026-11-16
 
 First release.
